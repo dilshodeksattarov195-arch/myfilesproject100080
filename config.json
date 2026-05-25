@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cacheealculate",
+        "uuid": 638800,
+        "checksum": "1t4g4k"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
